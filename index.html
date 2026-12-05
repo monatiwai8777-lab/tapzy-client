@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7fb">
+  <meta name="description" content="Explore Net Holidays and Pearl Education from Tapzy.">
+  <title>Tapzy | Our Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+            heading: ["Manrope", "sans-serif"]
+          },
+          colors: {
+            accent: "#a64ed1",
+            muted: "#777383"
+          },
+          backgroundImage: {
+            "grid-texture": "linear-gradient(rgba(211, 221, 255, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(211, 221, 255, 0.06) 1px, transparent 1px)"
+          },
+          backgroundSize: {
+            "grid-texture-size": "54px 54px, 54px 54px"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="relative isolate flex min-h-screen min-w-[320px] flex-col bg-[#100b20] font-sans text-white antialiased">
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+    <div class="absolute inset-0 bg-grid-texture bg-grid-texture-size opacity-40"></div>
+    <div class="absolute -right-40 -top-48 h-[540px] w-[540px] rounded-full border border-[#a99aff]/[0.12]"></div>
+    <div class="absolute -right-24 -top-32 h-[360px] w-[360px] rounded-full border border-[#a99aff]/[0.08]"></div>
+    <div class="absolute -bottom-56 -left-40 h-[520px] w-[520px] rounded-full border border-[#84c8ff]/[0.1]"></div>
+    <div class="absolute -bottom-36 -left-20 h-[360px] w-[360px] rounded-full border border-[#84c8ff]/[0.07]"></div>
+  </div>
+  <header class="relative z-10 mx-auto flex h-[94px] w-[min(1120px,calc(100%_-_64px))] items-center max-[600px]:h-[78px] max-[600px]:w-[calc(100%_-_40px)]">
+    <a class="inline-flex items-center focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-[#d9a8ff]" href="#" aria-label="Tapzy home">
+      <img class="block h-auto w-[176px] max-[600px]:w-[146px]" src="tapzy-white.png" alt="Tapzy">
+    </a>
+  </header>
+
+  <main class="relative z-10 grid flex-1 place-items-center px-6 pb-20 pt-12 max-[600px]:px-5 max-[600px]:pb-14 max-[600px]:pt-11">
+    <section class="w-[min(760px,100%)] text-center" aria-labelledby="welcome-title">
+      <p class="mx-auto mb-5 inline-flex rounded-full border border-white/15 bg-white/[0.07] px-4 py-2 text-[0.7rem] font-bold tracking-[0.18em] text-[#e4b7ff]">WELCOME TO TAPZY</p>
+      <h1 class="mb-[42px] bg-gradient-to-r from-white via-[#e5d5ff] to-[#b9dbff] bg-clip-text font-heading text-[clamp(2rem,5vw,3.25rem)] font-extrabold leading-[1.16] tracking-[-0.055em] text-transparent max-[600px]:mb-7 max-[600px]:text-[1.5rem]" id="welcome-title">Where would you like to go?</h1>
+
+      <div class="grid grid-cols-2 gap-5 max-[600px]:grid-cols-1 max-[600px]:gap-[14px]">
+        <!-- Replace each href value with the destination URL. -->
+        <button class="grid w-full min-h-[190px] cursor-pointer place-items-center rounded-[24px] border border-[#a9c5f6] bg-gradient-to-br from-[#eef6ff] via-[#f9fcff] to-[#dceaff] p-5 shadow-[0_12px_30px_rgba(13,49,105,0.22)] ring-1 ring-inset ring-white/80 transition-[transform,border-color,box-shadow] duration-[180ms] hover:-translate-y-1 hover:border-[#668de0] hover:shadow-[0_18px_36px_rgba(13,49,105,0.3)] active:scale-[0.99] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-[#e3b5ff] motion-reduce:transition-none max-[600px]:min-h-[152px] max-[600px]:rounded-[20px] max-[600px]:p-4" type="button" data-service="net" data-service-name="Net Holidays" aria-label="Choose a Net Holidays profile" aria-haspopup="dialog" aria-controls="social-dialog">
+          <img class="block max-h-[122px] w-full max-w-[285px] object-contain max-[600px]:max-h-[104px]" src="net-holidays-transparent.png" alt="Net Holidays">
+        </button>
+
+        <button class="grid w-full min-h-[190px] cursor-pointer place-items-center rounded-[24px] border border-[#f2b8c0] bg-gradient-to-br from-[#fff5f5] via-[#fffafa] to-[#ffe1e5] p-5 shadow-[0_12px_30px_rgba(113,28,40,0.18)] ring-1 ring-inset ring-white/80 transition-[transform,border-color,box-shadow] duration-[180ms] hover:-translate-y-1 hover:border-[#df6675] hover:shadow-[0_18px_36px_rgba(113,28,40,0.26)] active:scale-[0.99] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-4 focus-visible:outline-[#e3b5ff] motion-reduce:transition-none max-[600px]:min-h-[152px] max-[600px]:rounded-[20px] max-[600px]:p-4" type="button" data-service="pearl" data-service-name="Pearl Education" aria-label="Choose a Pearl Education profile" aria-haspopup="dialog" aria-controls="social-dialog">
+          <img class="block max-h-[122px] w-full max-w-[285px] object-contain max-[600px]:max-h-[104px]" src="pearl-transparent.png" alt="Pearl Education">
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="social-dialog" class="m-auto max-h-[calc(100%-32px)] w-[min(520px,calc(100%_-_32px))] max-w-none rounded-[28px] border border-white/15 bg-[#171127] p-0 text-white shadow-[0_24px_70px_rgba(0,0,0,0.65)] backdrop:bg-[#080515]/75 backdrop:backdrop-blur-sm">
+    <div class="p-6 sm:p-8">
+      <div class="mb-6 flex items-start justify-between gap-4">
+        <div>
+          <p class="mb-2 text-[0.68rem] font-bold tracking-[0.18em] text-[#d9a8ff]">FIND US ONLINE</p>
+          <h2 class="font-heading text-2xl font-bold tracking-tight">Choose a profile</h2>
+          <p class="mt-1 text-sm text-white/60"><span id="selected-service"></span></p>
+        </div>
+        <button class="grid h-10 w-10 shrink-0 cursor-pointer place-items-center rounded-full border border-white/10 bg-white/[0.06] text-white/75 transition hover:bg-white/[0.12] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a8ff]" type="button" data-close-dialog aria-label="Close profiles">
+          <svg aria-hidden="true" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="m6 6 12 12M18 6 6 18" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Replace the # values in profileUrls below with each business profile URL. -->
+      <div class="grid grid-cols-2 gap-3">
+        <a class="flex min-h-[112px] flex-col items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] py-4 text-sm font-semibold text-white/90 transition hover:border-white/25 hover:bg-white/[0.09] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a8ff]" href="#" data-platform="instagram">
+          <span class="grid h-11 w-11 place-items-center rounded-[14px] bg-gradient-to-br from-[#ff6a3d] via-[#e43d91] to-[#8445d8]">
+            <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.8" r="0.8" fill="white" stroke="none"></circle>
+            </svg>
+          </span>
+          <span>Instagram</span>
+        </a>
+
+        <a class="flex min-h-[112px] flex-col items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] py-4 text-sm font-semibold text-white/90 transition hover:border-white/25 hover:bg-white/[0.09] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a8ff]" href="#" data-platform="facebook">
+          <span class="grid h-11 w-11 place-items-center rounded-[14px] bg-[#1877f2]">
+            <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="white">
+              <path d="M13.7 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.3V10H7.5v3h2.8v8h3.4Z"></path>
+            </svg>
+          </span>
+          <span>Facebook</span>
+        </a>
+
+        <a class="flex min-h-[112px] flex-col items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] py-4 text-sm font-semibold text-white/90 transition hover:border-white/25 hover:bg-white/[0.09] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a8ff]" href="#" data-platform="google">
+          <span class="grid h-11 w-11 place-items-center rounded-[14px] bg-white">
+            <svg aria-hidden="true" class="h-7 w-7" viewBox="0 0 48 48">
+              <path fill="#4285F4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.6-4 6l6.5 5c3.8-3.5 6.1-8.6 6.1-14.7Z"></path>
+              <path fill="#34A853" d="M24 44c5.5 0 10.1-1.8 13.5-4.8l-6.5-5c-1.8 1.2-4.1 2-7 2-5.3 0-9.8-3.6-11.4-8.5l-6.7 5.2C9.3 39.5 16.1 44 24 44Z"></path>
+              <path fill="#FBBC05" d="M12.6 27.7c-.4-1.2-.7-2.4-.7-3.7s.2-2.5.7-3.7l-6.7-5.2C4.7 17.6 4 20.7 4 24s.7 6.4 1.9 8.9l6.7-5.2Z"></path>
+              <path fill="#EA4335" d="M24 11.5c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 5.6 29.5 4 24 4c-7.9 0-14.7 4.5-18.1 11.1l6.7 5.2c1.6-4.9 6.1-8.8 11.4-8.8Z"></path>
+            </svg>
+          </span>
+          <span>Google Review</span>
+        </a>
+
+        <a class="flex min-h-[112px] flex-col items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] py-4 text-sm font-semibold text-white/90 transition hover:border-white/25 hover:bg-white/[0.09] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d9a8ff]" href="#" data-platform="personal">
+          <span class="grid h-11 w-11 place-items-center rounded-[14px] bg-gradient-to-br from-[#26c6da] to-[#5266ff]">
+            <svg aria-hidden="true" class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8">
+              <circle cx="12" cy="8" r="3.5"></circle>
+              <path d="M5 20a7 7 0 0 1 14 0" stroke-linecap="round"></path>
+            </svg>
+          </span>
+          <span>Personal Profile</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="relative z-10 mx-auto flex min-h-[66px] w-[min(1120px,calc(100%_-_64px))] items-center justify-between gap-4 border-t border-white/15 text-[0.82rem] text-white/60 max-[600px]:min-h-[60px] max-[600px]:w-[calc(100%_-_40px)] max-[600px]:text-xs">
+    <span>© <span id="year"></span> Tapzy</span>
+    <span>Made for your next step.</span>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const socialDialog = document.getElementById("social-dialog");
+    const selectedService = document.getElementById("selected-service");
+    const profileUrls = {
+      net: { instagram: "#", facebook: "#", google: "#", personal: "#" },
+      pearl: { instagram: "#", facebook: "#", google: "#", personal: "#" }
+    };
+
+    document.querySelectorAll("[data-service]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const service = button.dataset.service;
+        selectedService.textContent = button.dataset.serviceName;
+        socialDialog.querySelectorAll("[data-platform]").forEach((profile) => {
+          profile.href = profileUrls[service][profile.dataset.platform];
+        });
+        socialDialog.showModal();
+      });
+    });
+
+    socialDialog.querySelector("[data-close-dialog]").addEventListener("click", () => {
+      socialDialog.close();
+    });
+
+    socialDialog.addEventListener("click", (event) => {
+      if (event.target === socialDialog) socialDialog.close();
+    });
+  </script>
+</body>
+</html>
